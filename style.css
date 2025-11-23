@@ -1,0 +1,25 @@
+/* Center the content */
+.container {
+    text-align: center;
+    margin-top: 50px;
+}
+
+/* The color-changing box */
+#color-box {
+    width: 200px;
+    height: 200px;
+    background-color: coral;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* Button styling */
+#change-color-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    background-color: #333;
+    color: white;
+    border-radius: 5px;
+}
